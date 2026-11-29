@@ -67,8 +67,8 @@ fail,fail,pass,pass,pass,pass,fail,4,fail,롯데렌탈,089860.KS,KR,58800.0,5410
 unknown,pass,pass,pass,fail,pass,fail,4,fail,TSE9766,9766.T,JP,30470.0,27300.0
 fail,fail,pass,pass,fail,fail,fail,2,fail,"Corpay, Inc. Common Stock",CPAY,US,458.3,427.46
 unknown,fail,pass,pass,fail,pass,fail,3,fail,TSE4612,4612.T,JP,1443.0,1316.0
-fail,pass,pass,pass,pass,fail,fail,4,fail,"Progyny, Inc. - Common Stock",PGNY,US,36.41,30.74
 unknown,fail,pass,pass,fail,fail,fail,2,fail,Enviri Corporation Common Stock,NVRI,US,24.08,21.36
+fail,pass,pass,pass,fail,fail,fail,3,fail,"Progyny, Inc. - Common Stock",PGNY,US,36.41,30.74
 unknown,fail,pass,pass,fail,pass,fail,3,fail,TSE2670,2670.T,JP,3275.0,3121.0
 fail,pass,fail,pass,fail,pass,fail,3,fail,ADMA Biologics Inc - Common Stock,ADMA,US,14.21,11.9
 pass,pass,fail,pass,fail,pass,fail,4,fail,Applovin Corporation - Class A Common ,APP,US,399.21,291.55
