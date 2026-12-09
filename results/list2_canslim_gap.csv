@@ -1,151 +1,151 @@
 ﻿C,A,N,S,L,I,M,n_pass,verdict,name,ticker,market,last,pivot
-fail,fail,pass,pass,pass,fail,fail,3,fail,"Box, Inc. Class A Common Stock",BOX,US,49.85,47.58
-fail,unknown,fail,pass,fail,unknown,fail,1,fail,셀바스AI,108860.KQ,KR,9440.0,8830.0
-fail,fail,fail,pass,fail,unknown,fail,1,fail,POSCO HOLDINGS INC. American Depositar,PKX,US,53.61,53.16
-fail,fail,fail,pass,fail,unknown,fail,1,fail,"Charter Communications, Inc. - Class A",CHTR,US,178.39,161.67
-fail,pass,fail,pass,fail,unknown,fail,2,fail,Comcast Corporation - Class A Common S,CMCSA,US,27.31,26.19
-unknown,fail,fail,pass,fail,pass,fail,2,fail,Roblox Corporation Class A Common Stoc,RBLX,US,68.43,59.91
-unknown,fail,fail,pass,fail,unknown,fail,1,fail,"Array Digital Infrastructure, Inc. Com",AD,US,34.04,32.2
-unknown,unknown,pass,pass,pass,unknown,fail,3,fail,"SentinelOne, Inc. Class A Common Stock",S,US,33.68,27.66
-fail,fail,fail,pass,fail,unknown,fail,1,fail,신성델타테크,065350.KQ,KR,41000.0,36250.0
-fail,fail,pass,pass,pass,unknown,fail,3,fail,TSE4498,4498.T,JP,2547.0,2035.0
-fail,pass,pass,pass,pass,unknown,fail,4,fail,한국정보인증,053300.KQ,KR,11000.0,6490.0
-fail,pass,pass,pass,fail,fail,fail,3,fail,"DocuSign, Inc. - Common Stock",DOCU,US,88.76,85.9
-unknown,fail,pass,pass,fail,unknown,fail,2,fail,TSE3788,3788.T,JP,2496.0,2355.0
-unknown,fail,fail,pass,fail,unknown,unknown,1,fail,恒宝股份,002104.SZ,CN,9.89,9.62
-pass,pass,pass,pass,pass,pass,fail,6,fail,TSE4258,4258.T,JP,7850.0,6740.0
-fail,fail,fail,pass,fail,unknown,fail,1,fail,한컴,030520.KQ,KR,18970.0,17230.0
-unknown,fail,fail,pass,fail,fail,unknown,1,fail,楚天龙,003040.SZ,CN,14.08,14.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4704,4704.T,JP,8526.0,8010.0
-pass,pass,pass,pass,fail,pass,fail,5,fail,"Fortinet, Inc. - Common Stock",FTNT,US,184.55,170.31
-pass,fail,pass,pass,pass,pass,fail,5,fail,"Palo Alto Networks, Inc. - Common Stoc",PANW,US,471.11,432.33
-fail,fail,pass,pass,fail,unknown,fail,2,fail,"F5, Inc. - Common Stock",FFIV,US,412.53,338.34
-fail,fail,pass,pass,fail,pass,fail,3,fail,Science Applications International Cor,SAIC,US,167.05,155.11
-fail,pass,pass,pass,fail,unknown,fail,3,fail,International Business Machines Corpor,IBM,US,286.19,259.87
-fail,fail,pass,pass,fail,fail,fail,2,fail,Biogen Inc. - Common Stock,BIIB,US,300.06,269.98
-unknown,unknown,fail,pass,fail,unknown,fail,1,fail,"ADTRAN Holdings, Inc. - Common Stock",ADTN,US,5.63,5.22
-unknown,unknown,pass,pass,fail,unknown,fail,2,fail,"Cloudflare, Inc. Class A Common Stock",NET,US,376.0,338.07
-pass,fail,pass,pass,fail,unknown,fail,3,fail,Lattice Semiconductor Corporation - Co,LSCC,US,138.87,123.61
-unknown,unknown,pass,pass,fail,unknown,fail,2,fail,TransAlta Corporation Ordinary Shares,TAC,US,14.33,14.19
-fail,fail,pass,pass,pass,pass,fail,4,fail,Radware Ltd. - Ordinary Shares,RDWR,US,43.21,38.73
-unknown,unknown,pass,pass,fail,unknown,fail,2,fail,"SailPoint, Inc. - Common Stock",SAIL,US,26.19,24.41
-fail,unknown,pass,pass,fail,unknown,fail,2,fail,Newell Brands Inc. - Common Stock,NWL,US,6.36,6.14
-unknown,fail,pass,pass,pass,pass,fail,4,fail,GitLab Inc. - Class A Common Stock,GTLB,US,57.64,53.58
-pass,unknown,pass,pass,fail,unknown,fail,3,fail,argenx SE - American Depositary Shares,ARGX,US,1186.07,1015.79
-unknown,unknown,pass,pass,fail,unknown,fail,2,fail,Vestis Corporation Common Stock,VSTS,US,16.19,15.87
-fail,pass,fail,pass,fail,unknown,fail,2,fail,HD현대일렉트릭,267260.KS,KR,544000.0,492500.0
-pass,unknown,fail,pass,fail,unknown,unknown,2,fail,拓维信息,002261.SZ,CN,35.56,26.72
-unknown,unknown,fail,pass,fail,unknown,fail,1,fail,젬백스,082270.KQ,KR,11370.0,10510.0
-fail,unknown,pass,pass,pass,pass,fail,4,fail,Lindblad Expeditions Holdings Inc.  - ,LIND,US,40.42,38.85
-unknown,unknown,fail,pass,fail,unknown,fail,1,fail,"Crescent Biopharma, Inc. - Common Stoc",CBIO,US,21.3,15.62
-unknown,unknown,fail,pass,pass,unknown,fail,2,fail,Sol-Gel Technologies Ltd. - Ordinary S,SLGL,US,208.43,73.11
-pass,fail,pass,pass,fail,unknown,unknown,3,fail,神州数码,000034.SZ,CN,26.95,23.0
-unknown,unknown,fail,pass,fail,unknown,fail,1,fail,HL만도,204320.KS,KR,38650.0,36500.0
-fail,pass,pass,pass,fail,unknown,unknown,3,fail,四川长虹,600839.SS,CN,9.38,6.78
-pass,fail,fail,pass,fail,unknown,fail,2,fail,아진엑스텍,059120.KQ,KR,7500.0,6870.0
-unknown,fail,fail,pass,fail,fail,unknown,1,fail,高新发展,000628.SZ,CN,52.01,51.21
-unknown,unknown,fail,pass,fail,unknown,fail,1,fail,로보스타,090360.KQ,KR,66300.0,65300.0
-fail,pass,fail,pass,fail,unknown,unknown,2,fail,莲花控股,600186.SS,CN,9.8,9.73
-unknown,unknown,fail,pass,fail,unknown,fail,1,fail,뉴로메카,348340.KQ,KR,18150.0,17080.0
-pass,unknown,fail,pass,fail,unknown,fail,2,fail,클로봇,466100.KQ,KR,24150.0,19630.0
-pass,unknown,fail,pass,fail,unknown,unknown,2,fail,骏亚科技,603386.SS,CN,15.94,15.75
-unknown,unknown,fail,pass,fail,unknown,fail,1,fail,에이프릴바이오,397030.KQ,KR,17050.0,13910.0
-fail,pass,pass,pass,fail,unknown,fail,3,fail,TSE6727,6727.T,JP,1017.0,949.0
-unknown,unknown,pass,pass,fail,unknown,unknown,2,fail,证通电子,002197.SZ,CN,11.36,6.73
-fail,fail,pass,pass,fail,unknown,fail,2,fail,Sanofi - American Depositary Shares,SNY,US,53.72,51.95
-fail,unknown,fail,pass,fail,unknown,fail,1,fail,"Amentum Holdings, Inc. Common Stock",AMTM,US,24.87,23.37
-fail,fail,pass,pass,fail,unknown,fail,2,fail,"Dollar Tree, Inc. - Common Stock",DLTR,US,149.9,148.54
-fail,fail,fail,pass,fail,unknown,unknown,1,fail,金牛化工,600722.SS,CN,13.36,12.21
-fail,fail,pass,pass,fail,unknown,fail,2,fail,"Agilent Technologies, Inc. Common Stoc",A,US,184.04,182.99
-unknown,unknown,fail,pass,fail,unknown,fail,1,fail,휴림로봇,090710.KQ,KR,7700.0,5720.0
-fail,fail,pass,pass,fail,unknown,unknown,2,fail,荣联科技,002642.SZ,CN,12.3,7.75
-fail,fail,fail,pass,fail,fail,unknown,1,fail,中京电子,002579.SZ,CN,16.07,13.5
-fail,fail,pass,pass,fail,pass,fail,3,fail,ICICI Bank Limited Common Stock,IBN,US,37.89,35.21
-fail,fail,pass,pass,fail,unknown,fail,2,fail,마녀공장,439090.KQ,KR,17010.0,16130.0
+fail,fail,pass,pass,pass,fail,fail,3,fail,"Box, Inc. Class A Common Stock",BOX,US,48.45,47.58
+unknown,unknown,pass,pass,pass,unknown,fail,3,fail,"MBX Biosciences, Inc. - Common Stock",MBX,US,80.38,65.38
+unknown,unknown,pass,pass,pass,unknown,fail,3,fail,"Navan, Inc. - Class A Common Stock",NAVN,US,33.84,30.53
+unknown,unknown,fail,pass,fail,unknown,unknown,1,fail,欧菲光,002456.SZ,CN,6.36,5.87
+unknown,unknown,pass,pass,pass,unknown,fail,3,fail,XChange TEC.INC - American Depositary ,XHG,US,7.92,3.51
+fail,pass,fail,pass,fail,unknown,fail,2,fail,"Chewy, Inc. Class A Common Stock",CHWY,US,26.38,23.83
+pass,fail,fail,pass,fail,unknown,fail,2,fail,"AAON, Inc. - Common Stock",AAON,US,89.95,86.58
+unknown,pass,fail,pass,fail,unknown,fail,2,fail,TSE3046,3046.T,JP,7360.0,7180.0
+fail,unknown,fail,pass,fail,unknown,fail,1,fail,셀바스AI,108860.KQ,KR,8870.0,8830.0
+fail,fail,fail,pass,fail,unknown,fail,1,fail,POSCO HOLDINGS INC. American Depositar,PKX,US,54.33,53.16
+fail,fail,fail,pass,fail,unknown,fail,1,fail,"Charter Communications, Inc. - Class A",CHTR,US,182.07,161.67
+unknown,fail,fail,pass,fail,pass,fail,2,fail,Roblox Corporation Class A Common Stoc,RBLX,US,70.04,59.91
+unknown,fail,fail,pass,fail,unknown,fail,1,fail,"Array Digital Infrastructure, Inc. Com",AD,US,34.6,32.2
+unknown,unknown,pass,pass,pass,unknown,fail,3,fail,"SentinelOne, Inc. Class A Common Stock",S,US,32.11,27.66
+fail,fail,fail,pass,fail,unknown,fail,1,fail,신성델타테크,065350.KQ,KR,39850.0,36250.0
+fail,fail,fail,pass,pass,unknown,fail,2,fail,TSE4498,4498.T,JP,2346.0,2035.0
+fail,pass,pass,pass,pass,unknown,fail,4,fail,한국정보인증,053300.KQ,KR,10000.0,6490.0
+unknown,fail,fail,pass,fail,unknown,unknown,1,fail,恒宝股份,002104.SZ,CN,10.17,9.62
+pass,pass,pass,pass,pass,pass,fail,6,fail,TSE4258,4258.T,JP,8050.0,6740.0
+unknown,fail,pass,pass,fail,unknown,fail,2,fail,TSE3788,3788.T,JP,2525.0,2355.0
+fail,fail,fail,pass,fail,unknown,fail,1,fail,한컴,030520.KQ,KR,19750.0,17230.0
+unknown,fail,fail,pass,fail,fail,unknown,1,fail,楚天龙,003040.SZ,CN,14.11,14.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4704,4704.T,JP,8456.0,8010.0
+pass,pass,pass,pass,fail,pass,fail,5,fail,"Fortinet, Inc. - Common Stock",FTNT,US,175.81,170.31
+fail,fail,fail,pass,fail,unknown,fail,1,fail,"F5, Inc. - Common Stock",FFIV,US,401.31,338.34
+fail,fail,pass,pass,fail,pass,fail,3,fail,Science Applications International Cor,SAIC,US,162.58,155.11
+fail,pass,pass,pass,fail,unknown,fail,3,fail,International Business Machines Corpor,IBM,US,283.59,259.87
+pass,fail,pass,pass,pass,pass,fail,5,fail,"Palo Alto Networks, Inc. - Common Stoc",PANW,US,455.87,432.33
+fail,fail,pass,pass,fail,fail,fail,2,fail,Biogen Inc. - Common Stock,BIIB,US,302.15,269.98
+unknown,unknown,fail,pass,fail,unknown,fail,1,fail,"ADTRAN Holdings, Inc. - Common Stock",ADTN,US,6.08,5.22
+unknown,unknown,pass,pass,fail,unknown,fail,2,fail,"Cloudflare, Inc. Class A Common Stock",NET,US,349.6,338.07
+pass,fail,pass,pass,fail,unknown,fail,3,fail,Lattice Semiconductor Corporation - Co,LSCC,US,139.43,123.61
+unknown,unknown,pass,pass,fail,unknown,fail,2,fail,TransAlta Corporation Ordinary Shares,TAC,US,14.42,14.19
+fail,fail,pass,pass,fail,pass,fail,3,fail,Radware Ltd. - Ordinary Shares,RDWR,US,40.93,38.73
+fail,unknown,pass,pass,fail,unknown,fail,2,fail,Newell Brands Inc. - Common Stock,NWL,US,6.24,6.14
+pass,unknown,pass,pass,fail,unknown,fail,3,fail,argenx SE - American Depositary Shares,ARGX,US,1191.43,1015.79
+unknown,unknown,pass,pass,pass,unknown,fail,3,fail,Vestis Corporation Common Stock,VSTS,US,16.24,15.87
+unknown,unknown,fail,pass,fail,unknown,fail,1,fail,"Rocket Companies, Inc. Class A Common ",RKT,US,15.43,15.4
+fail,pass,fail,pass,fail,unknown,fail,2,fail,HD현대일렉트릭,267260.KS,KR,508000.0,492500.0
+pass,unknown,fail,pass,fail,unknown,unknown,2,fail,拓维信息,002261.SZ,CN,33.8,26.72
+unknown,unknown,fail,pass,fail,unknown,fail,1,fail,젬백스,082270.KQ,KR,10660.0,10510.0
+unknown,unknown,fail,pass,fail,unknown,unknown,1,fail,格尔软件,603232.SS,CN,23.1,14.49
+fail,unknown,pass,pass,pass,pass,fail,4,fail,Lindblad Expeditions Holdings Inc.  - ,LIND,US,40.41,38.85
+unknown,unknown,fail,pass,fail,unknown,fail,1,fail,"Crescent Biopharma, Inc. - Common Stoc",CBIO,US,22.42,15.62
+unknown,unknown,fail,pass,pass,unknown,fail,2,fail,Sol-Gel Technologies Ltd. - Ordinary S,SLGL,US,212.74,73.11
+unknown,pass,fail,pass,fail,unknown,unknown,2,fail,海立股份,600619.SS,CN,15.6,15.35
+pass,fail,fail,pass,fail,unknown,unknown,2,fail,神州数码,000034.SZ,CN,25.04,23.0
+unknown,unknown,fail,pass,fail,unknown,fail,1,fail,HL만도,204320.KS,KR,39100.0,36500.0
+fail,pass,fail,pass,fail,unknown,unknown,2,fail,四川长虹,600839.SS,CN,8.44,6.78
+pass,fail,fail,pass,fail,unknown,fail,2,fail,아진엑스텍,059120.KQ,KR,7940.0,6870.0
+unknown,unknown,fail,pass,fail,unknown,fail,1,fail,로보스타,090360.KQ,KR,67000.0,65300.0
+unknown,unknown,fail,pass,fail,unknown,fail,1,fail,뉴로메카,348340.KQ,KR,18080.0,17080.0
+pass,unknown,fail,pass,fail,unknown,fail,2,fail,클로봇,466100.KQ,KR,25700.0,19630.0
+unknown,unknown,fail,pass,fail,unknown,fail,1,fail,에이프릴바이오,397030.KQ,KR,16280.0,13910.0
+fail,pass,pass,pass,fail,unknown,fail,3,fail,TSE6727,6727.T,JP,1016.0,949.0
+unknown,unknown,pass,pass,fail,unknown,unknown,2,fail,证通电子,002197.SZ,CN,11.0,6.73
+fail,fail,pass,pass,fail,unknown,fail,2,fail,Sanofi - American Depositary Shares,SNY,US,53.97,51.95
+fail,unknown,fail,pass,fail,unknown,fail,1,fail,"Amentum Holdings, Inc. Common Stock",AMTM,US,24.59,23.37
+fail,fail,fail,pass,fail,unknown,unknown,1,fail,金牛化工,600722.SS,CN,12.46,12.21
+unknown,unknown,fail,pass,fail,unknown,fail,1,fail,휴림로봇,090710.KQ,KR,7830.0,5720.0
+fail,fail,pass,pass,pass,unknown,unknown,3,fail,荣联科技,002642.SZ,CN,12.74,7.75
+fail,fail,fail,pass,fail,fail,unknown,1,fail,中京电子,002579.SZ,CN,15.29,13.5
+fail,fail,pass,pass,fail,pass,fail,3,fail,ICICI Bank Limited Common Stock,IBN,US,37.51,35.21
+fail,fail,pass,pass,fail,unknown,fail,2,fail,마녀공장,439090.KQ,KR,16740.0,16130.0
 fail,fail,fail,pass,fail,unknown,fail,1,fail,Telus Corporation Ordinary Shares,TU,US,10.09,9.87
-fail,fail,fail,pass,fail,unknown,fail,1,fail,스튜디오드래곤,253450.KQ,KR,28550.0,25850.0
-fail,fail,pass,pass,pass,pass,fail,4,fail,TSE4972,4972.T,JP,5880.0,4735.0
-fail,fail,fail,pass,fail,unknown,fail,1,fail,"BellRing Brands, Inc. Common Stock ",BRBR,US,17.67,11.05
-unknown,unknown,fail,pass,fail,unknown,unknown,1,fail,华升股份,600156.SS,CN,8.79,8.09
-fail,unknown,fail,pass,fail,unknown,fail,1,fail,"i3 Verticals, Inc. - Common Stock",IIIV,US,20.32,19.67
-fail,fail,pass,pass,fail,unknown,fail,2,fail,"Energizer Holdings, Inc. Common Stock",ENR,US,26.97,25.83
-fail,pass,fail,pass,fail,unknown,fail,2,fail,AECOM Common Stock,ACM,US,85.24,73.2
-unknown,unknown,fail,pass,fail,unknown,unknown,1,fail,真视通,002771.SZ,CN,15.6,12.61
-unknown,unknown,pass,pass,pass,unknown,unknown,3,partial,华胜天成,600410.SS,CN,29.77,15.32
-fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE6238,6238.T,JP,1736.0,1542.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4919,4919.T,JP,3705.0,3515.0
-unknown,fail,fail,pass,fail,unknown,fail,1,fail,TSE4579,4579.T,JP,858.0,687.0
-fail,pass,pass,pass,fail,unknown,fail,3,fail,TSE7522,7522.T,JP,1281.0,1050.0
-fail,unknown,pass,pass,fail,unknown,fail,2,fail,HWORLD-S,1179.HK,HK,41.78,40.3
-pass,pass,pass,pass,fail,pass,fail,5,fail,TSE7747,7747.T,JP,4187.0,3915.0
-unknown,unknown,pass,pass,fail,unknown,fail,2,fail,"CG Oncology, Inc. - Common stock",CGON,US,82.67,80.97
-fail,unknown,pass,pass,fail,unknown,fail,2,fail,H World Group Limited - American Depos,HTHT,US,53.59,51.16
-fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE7839,7839.T,JP,2416.0,2355.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,Stantec Inc Common Stock,STN,US,90.22,79.63
-fail,pass,pass,pass,pass,unknown,fail,4,fail,TSE2820,2820.T,JP,8540.0,7190.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE6794,6794.T,JP,4445.0,3915.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE9684,9684.T,JP,3486.0,3300.0
-unknown,unknown,fail,pass,fail,unknown,unknown,1,fail,北纬科技,002148.SZ,CN,8.58,7.23
-pass,fail,pass,pass,fail,pass,fail,4,fail,TSE4027,4027.T,JP,2452.0,2380.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE3632,3632.T,JP,537.0,500.0
-unknown,fail,pass,pass,pass,pass,fail,4,fail,Riskified Ltd. Class A Ordinary Shares,RSKD,US,10.96,9.23
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE6418,6418.T,JP,1565.0,1333.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4064,4064.T,JP,3965.0,3930.0
-fail,fail,pass,pass,pass,fail,fail,3,fail,"Azenta, Inc. - Common Stock",AZTA,US,50.04,41.71
-unknown,fail,pass,pass,pass,pass,fail,4,fail,"Fossil Group, Inc. - Common Stock",FOSL,US,9.42,8.25
-pass,fail,pass,pass,pass,pass,fail,5,fail,TSE7867,7867.T,JP,5353.0,5230.0
+fail,fail,fail,pass,fail,unknown,fail,1,fail,스튜디오드래곤,253450.KQ,KR,28250.0,25850.0
+fail,fail,pass,pass,pass,pass,fail,4,fail,TSE4972,4972.T,JP,6190.0,4735.0
+fail,fail,fail,pass,fail,unknown,fail,1,fail,"BellRing Brands, Inc. Common Stock ",BRBR,US,16.98,11.05
+fail,unknown,fail,pass,fail,unknown,fail,1,fail,"i3 Verticals, Inc. - Common Stock",IIIV,US,20.31,19.67
+fail,fail,pass,pass,fail,unknown,fail,2,fail,"Energizer Holdings, Inc. Common Stock",ENR,US,27.15,25.83
+fail,pass,fail,pass,fail,unknown,fail,2,fail,AECOM Common Stock,ACM,US,85.64,73.2
+unknown,unknown,fail,pass,fail,unknown,unknown,1,fail,真视通,002771.SZ,CN,14.06,12.61
+unknown,unknown,pass,pass,pass,unknown,unknown,3,partial,华胜天成,600410.SS,CN,28.51,15.32
+fail,unknown,fail,pass,fail,unknown,unknown,1,fail,泰嘉股份,002843.SZ,CN,16.44,15.86
+fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE6238,6238.T,JP,1741.0,1542.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4919,4919.T,JP,3745.0,3515.0
+unknown,fail,fail,pass,fail,unknown,fail,1,fail,TSE4579,4579.T,JP,821.0,687.0
+fail,pass,pass,pass,fail,unknown,fail,3,fail,TSE7522,7522.T,JP,1282.0,1050.0
+fail,unknown,pass,pass,fail,unknown,fail,2,fail,HWORLD-S,1179.HK,HK,41.62,40.3
+pass,pass,pass,pass,fail,pass,fail,5,fail,TSE7747,7747.T,JP,4150.0,3915.0
+fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE3088,3088.T,JP,2814.5,2799.0
+unknown,unknown,pass,pass,fail,unknown,fail,2,fail,"CG Oncology, Inc. - Common stock",CGON,US,81.98,80.97
+fail,unknown,pass,pass,fail,unknown,fail,2,fail,H World Group Limited - American Depos,HTHT,US,53.19,51.16
+fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE7839,7839.T,JP,2411.0,2355.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,Stantec Inc Common Stock,STN,US,90.66,79.63
+fail,unknown,fail,pass,unknown,unknown,fail,1,fail,"HawkEye 360, Inc. Common Stock",HAWK,US,18.93,15.79
+fail,pass,pass,pass,pass,unknown,fail,4,fail,TSE2820,2820.T,JP,8770.0,7190.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE6794,6794.T,JP,4470.0,3915.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE9684,9684.T,JP,3580.0,3300.0
+unknown,unknown,fail,pass,fail,unknown,unknown,1,fail,北纬科技,002148.SZ,CN,8.06,7.23
+pass,fail,pass,pass,fail,pass,fail,4,fail,TSE4027,4027.T,JP,2453.0,2380.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE3632,3632.T,JP,566.0,500.0
+unknown,fail,pass,pass,pass,pass,fail,4,fail,Riskified Ltd. Class A Ordinary Shares,RSKD,US,10.31,9.23
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE6418,6418.T,JP,1563.0,1333.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4064,4064.T,JP,3950.0,3930.0
+fail,fail,pass,pass,pass,fail,fail,3,fail,"Azenta, Inc. - Common Stock",AZTA,US,47.0,41.71
+unknown,fail,pass,pass,pass,pass,fail,4,fail,"Fossil Group, Inc. - Common Stock",FOSL,US,9.48,8.25
+pass,fail,pass,pass,pass,pass,fail,5,fail,TSE7867,7867.T,JP,5470.0,5230.0
 fail,fail,pass,pass,fail,pass,fail,3,fail,TSE6062,6062.T,JP,1967.0,1721.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7128,7128.T,JP,3055.0,3045.0
-fail,pass,pass,pass,pass,unknown,fail,4,fail,에스텍,069510.KQ,KR,25700.0,15700.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE9616,9616.T,JP,4107.0,3746.0
-unknown,fail,pass,pass,pass,pass,fail,4,fail,"Senseonics Holdings, Inc. - Common Sto",SENS,US,12.08,9.84
-pass,fail,pass,pass,fail,unknown,unknown,3,fail,飞亚达,000026.SZ,CN,26.6,21.65
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7701,7701.T,JP,4860.0,4575.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4912,4912.T,JP,2342.0,1946.0
-unknown,fail,pass,pass,fail,pass,fail,3,fail,Greenfire Resources Ltd. Common Shares,GFR,US,7.71,7.16
-pass,fail,pass,pass,pass,pass,fail,5,fail,"Delcath Systems, Inc. - Common Stock",DCTH,US,19.9,17.42
-fail,fail,pass,pass,fail,pass,fail,3,fail,한올바이오파마,009420.KS,KR,64700.0,43500.0
-unknown,unknown,fail,unknown,fail,unknown,fail,0,fail,TSE2870,2870.T,JP,8779.0,8632.0
-pass,unknown,pass,pass,pass,pass,fail,5,fail,"Xeris Biopharma Holdings, Inc. - Commo",XERS,US,18.53,13.74
-unknown,fail,pass,pass,fail,pass,fail,3,fail,Unity Software Inc. Common Stock,U,US,52.31,49.49
-unknown,fail,pass,pass,pass,pass,fail,4,fail,"Ardent Health, Inc. Common Stock",ARDT,US,16.57,13.25
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE9201,9201.T,JP,3522.0,3213.0
-fail,fail,pass,fail,fail,fail,fail,1,fail,Toyota Motor Corporation Common Stock,TM,US,211.45,200.86
-pass,pass,pass,pass,fail,pass,fail,5,fail,TSE9766,9766.T,JP,31070.0,27300.0
-pass,fail,pass,pass,pass,fail,fail,4,fail,Vericel Corporation - Common Stock,VCEL,US,62.91,46.87
-fail,fail,pass,pass,fail,fail,fail,2,fail,"Corpay, Inc. Common Stock",CPAY,US,462.34,427.46
-fail,fail,pass,pass,fail,pass,fail,3,fail,롯데렌탈,089860.KS,KR,58200.0,54100.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4612,4612.T,JP,1481.5,1316.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2222,2222.T,JP,2802.5,2787.0
-unknown,fail,pass,pass,fail,fail,fail,2,fail,Enviri Corporation Common Stock,NVRI,US,23.72,21.36
-fail,fail,pass,pass,fail,fail,fail,2,fail,"Progyny, Inc. - Common Stock",PGNY,US,37.46,30.74
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2670,2670.T,JP,3271.0,3121.0
-fail,pass,fail,pass,fail,pass,fail,3,fail,ADMA Biologics Inc - Common Stock,ADMA,US,13.08,11.9
-pass,pass,fail,pass,fail,pass,fail,4,fail,Applovin Corporation - Class A Common ,APP,US,433.38,291.55
-fail,fail,pass,pass,fail,fail,fail,2,fail,"U.S. Physical Therapy, Inc. Common Sto",USPH,US,97.93,89.98
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE3635,3635.T,JP,1972.5,1793.5
-pass,pass,pass,pass,fail,fail,fail,4,fail,"Palomar Holdings, Inc. - Common stock",PLMR,US,170.13,147.62
-unknown,fail,pass,pass,fail,pass,fail,3,fail,TSE4911,4911.T,JP,4291.0,3842.0
-fail,fail,fail,pass,fail,fail,fail,1,fail,"EPAM Systems, Inc. Common Stock",EPAM,US,163.25,145.89
-unknown,fail,pass,fail,fail,pass,fail,2,fail,Diageo plc Common Stock,DEO,US,105.38,98.1
-fail,fail,pass,pass,fail,fail,fail,2,fail,Vontier Corporation Common Stock ,VNT,US,45.58,37.62
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7267,7267.T,JP,1850.5,1831.0
-unknown,fail,fail,pass,pass,fail,fail,2,fail,"agilon health, inc. Common Stock",AGL,US,101.05,98.02
-fail,fail,fail,pass,fail,fail,fail,1,fail,"Onterris, Inc. Common Stock",ONT,US,24.25,16.67
-fail,pass,pass,pass,fail,pass,fail,4,fail,"Cardinal Health, Inc. Common Stock",CAH,US,269.39,262.29
-unknown,fail,pass,pass,pass,pass,fail,4,fail,TSE4565,4565.T,JP,2131.0,1634.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2587,2587.T,JP,5299.0,5003.0
-pass,pass,pass,pass,fail,pass,fail,5,fail,TSE4503,4503.T,JP,2936.5,2614.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,"Vertex, Inc. - Class A Common Stock",VERX,US,18.43,16.23
-fail,fail,pass,pass,fail,fail,fail,2,fail,Cars.com Inc. Common Stock ,CARS,US,13.24,13.15
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7575,7575.T,JP,1697.0,1655.0
-fail,fail,pass,pass,fail,fail,fail,2,fail,"Acadia Healthcare Company, Inc. - Comm",ACHC,US,35.73,34.04
-pass,pass,fail,pass,fail,pass,fail,4,fail,Sezzle Inc. - Common Stock,SEZL,US,149.31,141.72
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7947,7947.T,JP,3290.0,3080.0
-fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7832,7832.T,JP,7031.0,6528.0
-unknown,unknown,fail,pass,fail,fail,fail,1,fail,Allegiant Travel Company - Common Stoc,ALGT,US,83.23,82.98
-pass,pass,pass,pass,pass,pass,fail,6,fail,GigaCloud Technology Inc - Class A Ord,GCT,US,70.51,62.03
-pass,pass,pass,pass,fail,pass,fail,5,fail,"QuinStreet, Inc. - Common Stock",QNST,US,22.1,19.73
-fail,fail,pass,pass,fail,fail,fail,2,fail,LivaNova PLC - Ordinary Shares,LIVN,US,98.43,85.76
-unknown,fail,pass,pass,fail,fail,fail,2,fail,Helen of Troy Limited - Common Stock,HELE,US,34.48,31.98
-unknown,fail,fail,pass,unknown,fail,fail,1,fail,Medline Inc. - Class A common stock,MDLN,US,39.9,37.03
+fail,pass,pass,pass,pass,unknown,fail,4,fail,에스텍,069510.KQ,KR,26100.0,15700.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE9616,9616.T,JP,4198.0,3746.0
+unknown,fail,pass,pass,fail,pass,fail,3,fail,"Senseonics Holdings, Inc. - Common Sto",SENS,US,10.83,9.84
+pass,fail,pass,pass,fail,unknown,unknown,3,fail,飞亚达,000026.SZ,CN,26.7,21.65
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7701,7701.T,JP,4879.0,4575.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4912,4912.T,JP,2436.5,1946.0
+unknown,fail,pass,pass,fail,pass,fail,3,fail,Greenfire Resources Ltd. Common Shares,GFR,US,7.65,7.16
+pass,fail,pass,pass,pass,pass,fail,5,fail,"Delcath Systems, Inc. - Common Stock",DCTH,US,20.4,17.42
+fail,fail,pass,pass,fail,pass,fail,3,fail,한올바이오파마,009420.KS,KR,67100.0,43500.0
+unknown,unknown,fail,unknown,fail,unknown,fail,0,fail,TSE2870,2870.T,JP,8989.0,8632.0
+pass,unknown,pass,pass,pass,pass,fail,5,fail,"Xeris Biopharma Holdings, Inc. - Commo",XERS,US,18.83,13.74
+unknown,unknown,fail,pass,fail,unknown,unknown,1,fail,华升股份,600156.SS,CN,8.08,7.33
+unknown,fail,pass,pass,pass,pass,fail,4,fail,Unity Software Inc. Common Stock,U,US,54.15,49.49
+unknown,fail,pass,pass,pass,pass,fail,4,fail,"Ardent Health, Inc. Common Stock",ARDT,US,16.71,13.25
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE9201,9201.T,JP,3473.0,3213.0
+fail,fail,fail,fail,fail,fail,fail,0,fail,Toyota Motor Corporation Common Stock,TM,US,209.02,200.86
+pass,pass,pass,pass,fail,pass,fail,5,fail,TSE9766,9766.T,JP,31970.0,27300.0
+pass,fail,pass,pass,pass,fail,fail,4,fail,Vericel Corporation - Common Stock,VCEL,US,62.26,46.87
+fail,fail,pass,pass,fail,fail,fail,2,fail,"Corpay, Inc. Common Stock",CPAY,US,460.93,427.46
+fail,fail,pass,pass,fail,pass,fail,3,fail,롯데렌탈,089860.KS,KR,58300.0,54100.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4612,4612.T,JP,1466.5,1316.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2222,2222.T,JP,2862.5,2787.0
+unknown,fail,pass,pass,fail,fail,fail,2,fail,Enviri Corporation Common Stock,NVRI,US,24.65,21.36
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2670,2670.T,JP,3287.0,3121.0
+fail,fail,pass,pass,fail,fail,fail,2,fail,"Progyny, Inc. - Common Stock",PGNY,US,37.37,30.74
+fail,pass,fail,pass,fail,pass,fail,3,fail,ADMA Biologics Inc - Common Stock,ADMA,US,12.92,11.9
+pass,pass,fail,pass,fail,pass,fail,4,fail,Applovin Corporation - Class A Common ,APP,US,437.0,291.55
+pass,pass,pass,pass,fail,fail,fail,4,fail,"Palomar Holdings, Inc. - Common stock",PLMR,US,171.43,147.62
+fail,fail,pass,pass,fail,fail,fail,2,fail,"U.S. Physical Therapy, Inc. Common Sto",USPH,US,97.72,89.98
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE3635,3635.T,JP,2023.0,1793.5
+unknown,fail,pass,pass,fail,pass,fail,3,fail,TSE4911,4911.T,JP,4402.0,3842.0
+fail,fail,fail,pass,fail,fail,fail,1,fail,"EPAM Systems, Inc. Common Stock",EPAM,US,159.75,145.89
+unknown,fail,pass,fail,fail,pass,fail,2,fail,Diageo plc Common Stock,DEO,US,104.74,98.1
+fail,fail,pass,pass,fail,fail,fail,2,fail,Vontier Corporation Common Stock ,VNT,US,45.0,37.62
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7267,7267.T,JP,1843.0,1831.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE2587,2587.T,JP,5324.0,5003.0
+unknown,fail,fail,pass,pass,fail,fail,2,fail,"agilon health, inc. Common Stock",AGL,US,99.67,98.02
+fail,fail,fail,pass,fail,fail,fail,1,fail,"Onterris, Inc. Common Stock",ONT,US,24.22,16.67
+fail,pass,pass,pass,fail,pass,fail,4,fail,"Cardinal Health, Inc. Common Stock",CAH,US,267.46,262.29
+unknown,fail,pass,pass,pass,pass,fail,4,fail,TSE4565,4565.T,JP,2082.0,1634.0
+pass,pass,pass,pass,fail,pass,fail,5,fail,TSE4503,4503.T,JP,2895.5,2614.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,"Vertex, Inc. - Class A Common Stock",VERX,US,18.1,16.23
+fail,fail,pass,pass,fail,fail,fail,2,fail,Cars.com Inc. Common Stock ,CARS,US,13.18,13.15
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7575,7575.T,JP,1696.0,1655.0
+fail,fail,pass,pass,fail,fail,fail,2,fail,"Acadia Healthcare Company, Inc. - Comm",ACHC,US,34.06,34.04
+pass,pass,fail,pass,fail,pass,fail,4,fail,Sezzle Inc. - Common Stock,SEZL,US,146.18,141.72
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7947,7947.T,JP,3255.0,3080.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE7832,7832.T,JP,7196.0,6528.0
+unknown,unknown,fail,pass,fail,fail,fail,1,fail,Allegiant Travel Company - Common Stoc,ALGT,US,89.37,82.98
+pass,pass,pass,pass,pass,pass,fail,6,fail,GigaCloud Technology Inc - Class A Ord,GCT,US,70.95,62.03
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE4661,4661.T,JP,3632.0,3564.0
