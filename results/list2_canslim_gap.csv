@@ -1,5 +1,5 @@
 ﻿C,A,N,S,L,I,M,n_pass,verdict,name,ticker,market,last,pivot
-fail,fail,pass,pass,fail,unknown,fail,2,fail,TSE1518,1518.T,JP,2541.0,2403.0
+fail,fail,pass,pass,fail,pass,fail,3,fail,TSE1518,1518.T,JP,2541.0,2403.0
 fail,fail,pass,pass,pass,fail,fail,3,fail,TSE2612,2612.T,JP,3390.0,3310.0
 fail,fail,fail,pass,fail,pass,fail,2,fail,비에이치,090460.KS,KR,19900.0,17550.0
 unknown,unknown,fail,pass,fail,unknown,pass,2,fail,"XPLR Infrastructure, LP Common Units r",XIFR,US,10.78,7.2
