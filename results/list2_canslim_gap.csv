@@ -3,7 +3,7 @@ fail,fail,pass,pass,fail,pass,fail,3,fail,TSE1518,1518.T,JP,2659.0,2403.0
 unknown,unknown,fail,pass,fail,unknown,fail,1,fail,Trekor Metals Limited Common Shares,TGB,US,7.19,6.61
 fail,pass,pass,pass,fail,unknown,unknown,3,fail,燕京啤酒,000729.SZ,CN,13.64,13.29
 fail,fail,fail,pass,fail,unknown,unknown,1,fail,电科数字,600850.SS,CN,18.65,16.95
-fail,unknown,pass,pass,pass,unknown,fail,3,fail,"AvePoint, Inc. - Class A Common Stock",AVPT,US,22.17,19.6
+fail,fail,pass,pass,pass,pass,fail,4,fail,"AvePoint, Inc. - Class A Common Stock",AVPT,US,22.17,19.6
 fail,fail,fail,pass,fail,unknown,fail,1,fail,TSE7014,7014.T,JP,4450.0,3990.0
 fail,unknown,pass,pass,pass,unknown,fail,3,fail,BlackBerry Limited Common Stock,BB,US,14.34,13.62
 unknown,fail,fail,pass,fail,unknown,fail,1,fail,TSE4082,4082.T,JP,2030.0,1971.0
@@ -54,7 +54,7 @@ fail,fail,fail,pass,fail,unknown,unknown,1,fail,五洲新春,603667.SS,CN,60.77,
 pass,fail,pass,pass,fail,pass,fail,4,fail,"Frequency Electronics, Inc. - Common S",FEIM,US,94.56,70.05
 fail,fail,fail,pass,fail,unknown,fail,1,fail,"Nu Skin Enterprises, Inc. Common Stock",NUS,US,5.16,4.3
 unknown,unknown,pass,pass,pass,unknown,fail,3,fail,"Navan, Inc. - Class A Common Stock",NAVN,US,32.23,30.53
-fail,unknown,pass,pass,pass,unknown,unknown,3,fail,峨眉山Ａ,000888.SZ,CN,23.28,11.92
+fail,fail,pass,pass,pass,pass,unknown,4,fail,峨眉山Ａ,000888.SZ,CN,23.28,11.92
 fail,fail,pass,pass,fail,unknown,unknown,2,fail,爱柯迪,600933.SS,CN,19.32,14.76
 unknown,unknown,fail,pass,fail,unknown,fail,1,fail,솔트룩스,304100.KQ,KR,17930.0,13550.0
 fail,pass,fail,pass,fail,unknown,fail,2,fail,"Chewy, Inc. Class A Common Stock",CHWY,US,25.51,23.83
@@ -71,7 +71,7 @@ unknown,fail,pass,pass,fail,pass,fail,3,fail,Roblox Corporation Class A Common S
 unknown,fail,pass,pass,pass,pass,fail,4,fail,"SentinelOne, Inc. Class A Common Stock",S,US,39.29,27.66
 fail,fail,pass,pass,pass,unknown,fail,3,fail,TSE4498,4498.T,JP,4215.0,2035.0
 pass,pass,pass,pass,pass,pass,fail,6,fail,TSE4258,4258.T,JP,10450.0,6740.0
-fail,fail,pass,pass,pass,unknown,fail,3,fail,TSE3788,3788.T,JP,3460.0,2355.0
+fail,fail,pass,pass,pass,pass,fail,4,fail,TSE3788,3788.T,JP,3460.0,2355.0
 fail,pass,pass,pass,fail,unknown,fail,3,fail,쿠콘,294570.KQ,KR,35450.0,23550.0
 fail,fail,fail,pass,fail,unknown,fail,1,fail,갤럭시아머니트리,094480.KQ,KR,5640.0,4935.0
 pass,pass,pass,pass,pass,pass,fail,6,fail,"Fortinet, Inc. - Common Stock",FTNT,US,213.67,170.31
@@ -105,7 +105,7 @@ unknown,unknown,fail,pass,fail,unknown,fail,1,fail,"Crescent Biopharma, Inc. - C
 unknown,unknown,pass,pass,pass,unknown,fail,3,fail,Sol-Gel Therapeutics Ltd. - Ordinary S,SLGL,US,267.96,73.11
 pass,unknown,fail,pass,fail,unknown,fail,2,fail,클로봇,466100.KQ,KR,28800.0,19630.0
 unknown,unknown,fail,pass,fail,unknown,fail,1,fail,에이프릴바이오,397030.KQ,KR,17600.0,13910.0
-fail,unknown,pass,pass,fail,unknown,unknown,2,fail,格尔软件,603232.SS,CN,28.18,14.49
+fail,fail,pass,pass,fail,fail,unknown,2,fail,格尔软件,603232.SS,CN,28.18,14.49
 fail,unknown,fail,pass,fail,unknown,unknown,1,fail,浙大网新,600797.SS,CN,6.98,6.44
 fail,fail,fail,pass,fail,pass,fail,2,fail,XP Inc. - Class A Common Stock,XP,US,16.22,15.86
 fail,pass,pass,pass,fail,unknown,fail,3,fail,TSE6727,6727.T,JP,1018.0,949.0
